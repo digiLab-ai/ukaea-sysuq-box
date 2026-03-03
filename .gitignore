@@ -5,3 +5,6 @@
 *.vtu
 *.pvd
 *.pt
+*.vtp
+*.stl
+*.mechdat
